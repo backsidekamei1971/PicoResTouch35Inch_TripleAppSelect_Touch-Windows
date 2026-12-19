@@ -6,6 +6,7 @@
 ーーー<br>
 ダウンロードはここから<br>
 https://github.com/Bodmer/TFT_espi <br>
+ーーー<br>
 【Pico2】では無理で【Pico】でないと出来ない<br>
 書込みは2回やらないと上手くいかない<br>
 【1回目】はuf2接続(Bootボタンを押しながらUSB差し込み)<br>
