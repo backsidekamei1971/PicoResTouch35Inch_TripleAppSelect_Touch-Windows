@@ -22,9 +22,9 @@ void setup(void) {
 void loop() {
   uint16_t x, y;
   tft.setRotation(3);
-  tft.fillRect(0,0,80,80,TFT_BLUE);
-  tft.fillRect(80,0,80,80,TFT_YELLOW);
-  tft.fillRect(160,0,80,80,TFT_RED);
+  tft.fillRoundRect(0,0,80,80,10,TFT_BLUE);
+  tft.fillRoundRect(80,0,80,80,10,TFT_YELLOW);
+  tft.fillRoundRect(160,0,80,80,10,TFT_RED);
   if (tft.getTouch(&x, &y)) {
     //tft.fillEllipse(x,y,10,10,TFT_BLACK);
     tft.fillRect(345,20,130,20,TFT_BLACK);
@@ -165,19 +165,19 @@ void loop() {
   tft.drawLine(385, 170, 10, 170, TFT_BLACK);
   tft.drawLine(385, 310, 385, 100, TFT_BLACK);
   tft.drawCircle(50,250,50,TFT_RED);
-  tft.fillRect(130,200,100,100,TFT_BLACK);
+  tft.fillRoundRect(130,200,100,100,10,TFT_BLACK);
   tft.setTextSize(4);
   tft.setTextColor(TFT_WHITE);
   tft.setCursor(160,240);
   tft.print("ON");
-  tft.fillRect(260,200,100,100,TFT_BLACK);
+  tft.fillRoundRect(260,200,100,100,10,TFT_BLACK);
   tft.setTextSize(4);
   tft.setTextColor(TFT_WHITE);
   tft.setCursor(280,240);
   tft.print("OFF");
 
-  tft.fillRect(390,100,80,220,TFT_YELLOW);
-  tft.fillRect(400,320-y,60,30,TFT_BLACK);
+  tft.fillRoundRect(390,100,80,220,10,TFT_YELLOW);
+  tft.fillRoundRect(400,320-y,60,30,10,TFT_BLACK);
 
  
   if (80>=x && 10<=x && y>=100 && y<=320){
@@ -195,11 +195,11 @@ void loop() {
     //tft.fillRect(370,0,80,80,TFT_BLACK);
   }
     if (360>=x  &&  x>=260 && y<=130 && y>=30){ 
-    tft.fillRect(200,100,50,50,TFT_YELLOW);
+    tft.fillRoundRect(200,100,50,50,10,TFT_YELLOW);
     tft.fillCircle(50,250,50,TFT_YELLOW);
     }
     if (260>=x  &&  x>=130 && y<=130 && y>=30){ 
-    tft.fillRect(200,100,50,50,TFT_BLUE);
+    tft.fillRoundRect(200,100,50,50,10,TFT_BLUE);
     tft.fillCircle(50,250,50,TFT_BLUE);
     }
   
