@@ -13,7 +13,8 @@ https://github.com/Bodmer/TFT_espi <br>
 【1回目】と【2回目】の間に一回はUSB差し込みを外して<br>
 【2回目】はCOM接続<br>
 
-<img width="1189" height="866" alt="IMG_9285" src="https://github.com/user-attachments/assets/5193c3be-bd65-4b72-897c-5205b05e9073" /><br>
+<img width="1426" height="1148" alt="IMG_9602" src="https://github.com/user-attachments/assets/0f845c80-a71e-4053-94f5-a12d96e9d1fa" />
+<br>
 緑色で囲ってある部分は左側のResourcesと言うところの【Demo】からダウンロードしたファイルで、それで持ってBodmerTFT_eSPIライブラリ(【C:>ProgramFile／Arduino／library】左側)を置き換える勇気<br>
 <img width="1352" height="961" alt="IMG_9289" src="https://github.com/user-attachments/assets/452e3f2c-921d-4d9d-a80a-7f16b6a07bb9" />
 
