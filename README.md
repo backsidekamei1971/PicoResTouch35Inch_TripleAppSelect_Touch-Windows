@@ -1,3 +1,11 @@
+一回でも【2.8インチPicoResTouch専用】に<br>
+【Bodmer TFT_eSPI】を置き換えたら、<br>
+再び【3.5インチPicoResTouch】に書込む場合は、<br>
+ーーー<br>
+再びネットからオリジナルの【Bodmer TFT_eSPI】をダウンロード【再置換】を行わないといけない<br>
+ーーー<br>
+ダウンロードはここから<br>
+https://github.com/Bodmer/TFT_espi <br>
 【Pico2】では無理で【Pico】でないと出来ない<br>
 書込みは2回やらないと上手くいかない<br>
 【1回目】はuf2接続(Bootボタンを押しながらUSB差し込み)<br>
